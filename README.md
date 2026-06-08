@@ -1,16 +1,30 @@
 
-# 👋 Hello, I'm Ekram
+# 👋 Hi, I'm Ekram
 
 ## 🚀 About Me
-Freshly graduated in computer science from UQU. I am a dedicated programmer with a passion for Machine Learning. Also, I Like mobile development. I have worked on Flutter projects such as 'weqaa' for my graduation project and 'Tarmeem' in my coop training. And I am learning React Native and working on startup project. In general, Making applications smart by integrating AI is what I enjoy most.
+
+Computer Science graduate passionate about building scalable applications and intelligent products.
+
+I specialize in **Django**, **React**, and **React Native**, with experience designing APIs, full-stack applications, and mobile solutions. I enjoy solving complex problems, creating clean architectures, and integrating AI into real-world products.
 
 ## 💻 Tech Stack
-- Languages: Python, Dart, Java, Javascrip
-- Frameworks: Pytorch, Flutter, React Native, Django
+
+**Languages:** Python, JavaScript, SQL
+
+**Backend:** Django, Django REST Framework
+
+**Frontend:** React, React Native
+
+**Databases:** PostgreSQL, MySQL
+
+**Tools:** Git, Docker
 
 ## 🌱 Current Focus
-I am currently diving deeper into Full Stack Mobile Development to enhance my expertise. 
 
+* Full-Stack Development
+* Mobile App Development with React Native
+* AI-Powered Applications
+* Backend Architecture & APIs
 
 <!--
 **Ekram-20/Ekram-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
