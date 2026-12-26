@@ -1,51 +1,29 @@
-
 # 👋 Hi, I'm Ekram
 
 ## 🚀 About Me
 
-Computer Science graduate passionate about building scalable applications and intelligent products.
+Software Engineer and Master's student in Applied AI, passionate about building scalable systems and solving complex problems.
 
-I specialize in **Django**, **React**, and **React Native**, with experience designing APIs, full-stack applications, and mobile solutions. I enjoy solving complex problems, creating clean architectures, and integrating AI into real-world products.
+I specialize in **backend engineering, system architecture, and application development**, with an interest in integrating AI into real-world solutions.
 
-## 💻 Tech Stack
+## 💡 Core Skills
 
-**Languages:** Python, JavaScript, SQL
-
-**Backend:** Django, Django REST Framework
-
-**Frontend:** React, React Native
-
-**Databases:** PostgreSQL, MySQL
-
-**Tools:** Git, Docker
+- Backend Engineering & API Development
+- Database Design & Optimization
+- Software Architecture & Scalability
+- Problem Solving & Algorithmic Thinking
+- AI, NLP & Large Language Models
 
 ## 🌱 Current Focus
 
-* Full-Stack Development
-* Mobile App Development with React Native
-* AI-Powered Applications
-* Backend Architecture & APIs
-
-<!--
-**Ekram-20/Ekram-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- Building reliable and scalable backend systems
+- Applied AI and Arabic NLP research
+- Exploring LLMs and AI-powered applications
 
 ## 🌐 Connect with Me
-- [email](mailto:ekramferasj@gmail.com)
+
+- [Email](mailto:ekramferasj@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/ekram-feras/)
 - [Twitter](https://twitter.com/Ekram_j)
-
-## 🔭 Current Learning
-
 
 -->
